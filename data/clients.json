@@ -1,0 +1,22 @@
+{
+  "AN01": {
+    "id": "AN01",
+    "name": "Anna Nowak",
+    "created_at": "2025-06-10"
+  },
+  "PK02": {
+    "id": "PK02",
+    "name": "Piotr Kowalski",
+    "created_at": "2025-09-01"
+  },
+  "MZ03": {
+    "id": "MZ03",
+    "name": "Marta Zawadzka",
+    "created_at": "2024-03-15"
+  },
+  "TW04": {
+    "id": "TW04",
+    "name": "Tomasz Wisniewski",
+    "created_at": "2023-11-20"
+  }
+}
